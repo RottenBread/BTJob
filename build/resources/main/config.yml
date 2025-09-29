@@ -1,0 +1,5 @@
+# BTJob v1.51
+exp-per-level: 70
+gate-level:
+  enable: true
+  levels: [19, 39, 59, 79, 99]
